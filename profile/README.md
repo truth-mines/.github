@@ -17,13 +17,13 @@ This organization hosts standalone publication packages derived from that reposi
 | [`kuperberg-quadrilateral-bound`](https://github.com/truth-mines/kuperberg-quadrilateral-bound) | Explicit global upper bound $\frac{141}{100}$ for Kuperberg's planar quadrilateral conjecture | [`PALOMAR-2026-12-05-000045`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000045&version=1) |
 | [`alpern-symmetric-rendezvous`](https://github.com/truth-mines/alpern-symmetric-rendezvous) | Tight symmetric rendezvous bounds on the line: $\frac{4199}{1000} \le R_U \le R^s \le \frac{425452}{100000}$ | [`PALOMAR-2026-12-05-000052`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000052&version=1) |
 | [`disconnected-realization-space`](https://github.com/truth-mines/disconnected-realization-space) | 12-element simple rank-3 oriented matroid with disconnected realization space (lowering Tsukamoto 2013's 13-element bound on Ringel 1956) | [`PALOMAR-2026-12-05-000064`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000064&version=1) |
+| [`planar-opaque-set-bounds`](https://github.com/truth-mines/planar-opaque-set-bounds) | Explicit planar opaque set lower bounds for the unit square, unit disk, and equilateral triangle | [`PALOMAR-2026-12-05-000065`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000065&version=1) |
 
 ## Additional Standalone Packages
 
 | Repository | Result | Verification / Archive |
 | --- | --- | --- |
-| [`planar-opaque-set-bounds`](https://github.com/truth-mines/planar-opaque-set-bounds) | Explicit planar opaque set lower bounds for the unit square, unit disk, and equilateral triangle | Lean 4.35.0 (`nanoda` + `con-ron`), [`10.5281/zenodo.24748306`](https://doi.org/10.5281/zenodo.24748306) |
-| [`gallai-path-decomposition`](https://github.com/truth-mines/gallai-path-decomposition) | Uniform sub-$\frac{2}{3}n$ path decomposition bounds for regular ($d \ge 4$) and bounded-ratio connected graphs (Erdős Problem #583) | Lean 4.35.0 (`nanoda` + `con-ron`) |
+| [`gallai-path-decomposition`](https://github.com/truth-mines/gallai-path-decomposition) | Sub-$\frac{2}{3}$ linear-coefficient path decomposition bounds for regular ($d \ge 4$) and bounded-ratio connected graphs (Erdős Problem #583) | Lean 4.35.0 (`nanoda` + `con-ron`) |
 | [`bondy-longest-cycle`](https://github.com/truth-mines/bondy-longest-cycle) | Self-contained Lean 4 proof of Bondy's 1980 longest-cycle conjecture (minimum-degree version, $k = 4$, all $n$) | Lean 4.35.0 (`nanoda` + `con-ron`) |
 | [`rado-three-variable-bound`](https://github.com/truth-mines/rado-three-variable-bound) | Three-variable Rado boundedness sharpened from 24 to 12 colours and 4-colourability for $|a_i| \le 8$ | Lean 4.35.0, [`10.5281/zenodo.24713080`](https://doi.org/10.5281/zenodo.24713080) |
 | [`hadwiger-covering-bounds`](https://github.com/truth-mines/hadwiger-covering-bounds) | Improved Hadwiger covering bounds and explicit low-dimensional coverings | Independently verified computational certificates |
