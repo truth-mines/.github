@@ -22,6 +22,7 @@ This organization hosts standalone publication packages derived from that reposi
 | [`gallai-path-decomposition`](https://github.com/truth-mines/gallai-path-decomposition) | Sub-$\frac{2}{3}$ linear-coefficient path decomposition bounds for regular ($d \ge 4$) and bounded-ratio connected graphs (Erdős Problem #583) | [`PALOMAR-2026-12-05-000070`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000070&version=1) |
 | [`firsching-f374225-polytopality`](https://github.com/truth-mines/firsching-f374225-polytopality) | 4-dimensional polytope realizability of Firsching's 12-vertex neighborly 3-sphere $F_{374225}$ (settling Firsching 2017, Question 4) | [`PALOMAR-2026-12-05-000095`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000095&version=1) |
 | [`higher-dim-erdos-szekeres`](https://github.com/truth-mines/higher-dim-erdos-szekeres) | Exact higher-dimensional Erdős–Szekeres and convex-hole lower bounds $g^{(5)}(9) \ge 13$, $h^{(5)}(9) \ge 13$, $g^{(4)}(8) \ge 13$, and $h^{(4)}(8) \ge 13$ | [`PALOMAR-2026-12-05-000096`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000096&version=1) |
+| [`ear-intersecting-triangulations`](https://github.com/truth-mines/ear-intersecting-triangulations) | Exact ear-intersecting Kalai–Meagher conjecture for convex $n$-gon triangulations ($|\mathcal{F}| \le C_{n-3}$ with ear-star uniqueness, all $n \ge 4$) | [`PALOMAR-2026-12-06-000008`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-06-000008&version=1) |
 
 ## Additional Standalone Packages
 
